@@ -1,0 +1,4 @@
+<h1>Car Sales Analysis</h1>
+<h3>Total Cars Sold: {{ total_sales }}</h3>
+<h3>Total Revenue: {{ total_revenue }}</h3>
+<ul>{% for i in brand_data %}<li>{{ i.brand }} : {{ i.total }}</li>{% endfor %}</ul>
